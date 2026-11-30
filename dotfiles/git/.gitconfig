@@ -1,9 +1,32 @@
 [user]
 	email = aszymanski90@gmail.com
-	name = Adrian Szymański
+	name = Adrian Szymanski
 [core]
 	editor = nvim
+	excludesfile = /home/aszymanski/.gitignore_global
+	pager = less -FRX
+	#pager = delta
+[push]
+	autoSetupRemote = true
 [alias]
+	a = add
+	cp = cherry-pick -x
+	d = diff
+	dd = -c core.pager=delta diff
+	dds = -c core.pager=delta -c delta.side-by-side=true diff
 	st = status
 	ll = log --oneline
-	dd = diff
+	fixup = commit --fixup
+	riau = rebase -i --autosquash --update-refs
+	pusho = push --force-with-lease origin
+	pushf = push --force-with-lease
+
+[interactive]
+	diffFilter = delta --color-only
+[delta]
+	#side-by-side = true
+	navigate = true
+[merge]
+	conflictStyle = zdiff3
+[rerere]
+	enabled = true
