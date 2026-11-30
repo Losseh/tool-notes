@@ -1,6 +1,6 @@
 [user]
 	email = aszymanski90@gmail.com
-	name = Adrian Szymanski
+	name = Adrian Szymański
 [core]
 	editor = nvim
 	excludesfile = /home/aszymanski/.gitignore_global
