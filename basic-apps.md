@@ -4,17 +4,7 @@
 
 ```bash
 sudo apt update && \
-sudo apt install rg \
-  fd-find \
-  ripgrep \
-  jq \
-  fzf \
-  xclip \
-  stow \
-  bat \
-  btop \
-  ncdu \
-  snap
+sudo apt install rg fd-find ripgrep jq fzf xclip stow bat btop ncdu snap rsync
 ```
 
 ```bash
