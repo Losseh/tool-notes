@@ -21,9 +21,10 @@ general structure: `range` `command`
 
 `:%!cmd`, e.g.:
 
-- `:%!jq .` - pretty prints the json file
+- `:%!jq .` - pretty prints the json
 - `:%!js -c .` - minifies a json file
 - `:%!jq '.items[0]'` replaces the buffer with one part of the file.
+- `:%!xmlling --format -` - pretty prints the xml
 
 #### specific ranges
 
@@ -39,6 +40,15 @@ general structure: `range` `command`
 - w - next buffer
 - s - split window
 - v - vsplit window
+- `:new` - opens new buffer split horizontally
+- `:vnew` - opens new buffer split vertically
+
+### diffing
+
+1. have 2 buffers side by side (vertically)
+2. then in each buffer run `:diffthis`
+
+- `:diffoff` to exclude the buffer from diffing
 
 ### macros
 
