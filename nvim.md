@@ -49,6 +49,12 @@ general structure: `range` `command`
 2. then in each buffer run `:diffthis`
 
 - `:diffoff` to exclude the buffer from diffing
+- `do` - diff obtain
+- `dp` - diff put
+- `]c` - next change
+- `[c` - previous change
+
+[wider cheatsheat](https://devhints.io/vim-diff)
 
 ### macros
 
