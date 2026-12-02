@@ -510,7 +510,7 @@ ui {
 }
 terminal {
     font "0xProto Nerd Font Mono"
-    font_size 10
+    font_size 11
     cursor_style "bar"
     cursor_blink true
     cursor_unfocused_hollow false
