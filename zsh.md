@@ -1,5 +1,11 @@
 # zsh
 
+## features
+
+### open editor to edit prompt
+
+`<CTRL>+X <CTRL>+E`
+
 ## installation
 
 ```bash
