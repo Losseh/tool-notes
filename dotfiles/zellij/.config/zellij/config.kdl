@@ -115,6 +115,9 @@ keybinds {
         unbind "Ctrl g"
         bind "Ctrl Alt g" { SwitchToMode "Normal"; }
     }
+    normal {
+        unbind "Ctrl b"
+    }
 }
  
 // Toggle enabling the mouse mode.
