@@ -6,6 +6,28 @@
 
 `<CTRL>+X <CTRL>+E`
 
+### edit failed previous command in $EDITOR
+
+`fc`
+
+### reuse previous
+
+#### last argument
+
+`!$`
+
+#### all arguments
+
+`!*`
+
+#### whole output
+
+`!!`
+
+#### replace
+
+`<tab>` replaces all above to the actual
+
 ## installation
 
 ```bash
